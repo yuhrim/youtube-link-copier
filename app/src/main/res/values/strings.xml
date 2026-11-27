@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Копировать ссылку</string>
+    <string name="toast_copied">Ссылка скопирована</string>
+    <string name="toast_not_found">Ссылка YouTube не найдена</string>
+    <string name="check_mark">\u2713</string>
+</resources>

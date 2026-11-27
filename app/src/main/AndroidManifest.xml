@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- No permissions: the app is fully offline and only touches the clipboard. -->
+
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_clipboard"
+        android:label="@string/app_name"
+        android:supportsRtl="true">
+
+        <!-- Share target only. No MAIN/LAUNCHER activity on purpose: no launcher icon,
+             nothing to start manually, nothing in the app drawer. -->
+        <activity
+            android:name=".ShareActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:icon="@mipmap/ic_clipboard"
+            android:label="@string/app_name"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@style/Theme.LinkCopier.Transparent">
+
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
